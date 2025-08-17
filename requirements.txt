@@ -1,0 +1,7 @@
+# 核心依赖
+openai>=1.0.0
+playwright>=1.40.0
+httpx>=0.25.0
+beautifulsoup4>=4.12.0
+markdownify>=0.11.0
+python-dotenv>=0.21.0
